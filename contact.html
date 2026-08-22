@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — Muhammad Uzair Sami</title>
+<meta name="description" content="Get in touch with Muhammad Uzair Sami.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <div class="brand">Muhammad Uzair <span>Sami</span></div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" aria-current="page">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap" style="padding-bottom: 40px;">
+    <p class="eyebrow">Contact Us</p>
+    <h1 style="max-width: 18ch;">Let's talk — reach out anytime.</h1>
+    <p class="lede">
+      Have a question, an opportunity, or just want to say hello? Use the form
+      below or reach me directly using the details on the right.
+    </p>
+  </section>
+
+  <section class="block wrap">
+    <div class="contact-grid">
+      <div>
+        <h2 style="font-size: 1.3rem;">Send a message</h2>
+        <form class="contact-form" onsubmit="return handleSubmit(event)">
+          <div>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required>
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="What's on your mind?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="border:none; cursor:pointer;">Send Message</button>
+          <p id="formNote" style="color: var(--muted); font-size: 0.85rem; margin: 0;"></p>
+        </form>
+      </div>
+
+      <div>
+        <h2 style="font-size: 1.3rem;">Direct details</h2>
+        <ul class="info-list">
+          <li>
+            <span class="label">Name</span>
+            Muhammad Uzair Sami
+          </li>
+          <li>
+            <span class="label">GitHub</span>
+            <a href="https://github.com/Uzairsami2000" target="_blank" rel="noopener">github.com/Uzairsami2000</a>
+          </li>
+          <li>
+            <span class="label">Project Repository</span>
+            <a href="https://github.com/Uzairsami2000/github-final-project" target="_blank" rel="noopener">github-final-project</a>
+          </li>
+        </ul>
+        <p style="color: var(--muted); font-size: 0.9rem;">
+          This form is a front-end demo for the purposes of this project — it
+          doesn't send email on its own. Connect it to a form service or backend
+          if you'd like it to deliver messages live.
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    &copy; 2026 Muhammad Uzair Sami. Built and deployed with GitHub Pages.
+  </div>
+</footer>
+
+<script>
+  function handleSubmit(event) {
+    event.preventDefault();
+    document.getElementById('formNote').textContent =
+      "Thanks! This demo form doesn't send messages yet — reach out via GitHub in the meantime.";
+    event.target.reset();
+    return false;
+  }
+</script>
+
+</body>
+</html>
